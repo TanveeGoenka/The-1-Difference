@@ -1,0 +1,8 @@
+# Source originals stay local (large files)
+_source/
+# Local tool settings
+.claude/
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
