@@ -6,3 +6,6 @@ _source/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Separate repo (email signatures)
+the-one-difference-signatures/
