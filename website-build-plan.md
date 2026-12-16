@@ -24,7 +24,7 @@ Plan for turning Figma "Website Design v2" into a live, animated HTML and CSS si
 ## 3. Project structure
 
 ```
-site/
+docs/
   index.html, clinicians.html, thanks.html, privacy.html, terms.html, 404.html
   assets/
     css/   tokens.css (colours, type, spacing, motion), base.css, components.css, sections.css, motion.css
@@ -69,7 +69,7 @@ Only `transform`, `opacity`, `clip-path` and SVG `stroke-dashoffset` are animate
 
 ## 6b. Blu, the AI companion character
 
-- **Source:** 32 poses cut from the supplied character sheet, in `site/assets/blu/` and in the Figma "Blu character library".
+- **Source:** 32 poses cut from the supplied character sheet, in `docs/assets/blu/` and in the Figma "Blu character library".
 - **Where Blu appears:**
   - Life with Type 1: the moment markers (with a plate, thinking, skipping).
   - How it works: Blu greeting next to the chat, and as Blu's avatar in the chat tag.
@@ -112,7 +112,7 @@ Built at 390, 768, 1024 and 1440 pixels wide.
 
 1. **Image approval:** the v2 image set and hero carousel. **Done, approved 7 Dec 2026.**
 2. **Mobile v2 in Figma**, with Blu placed. **Done.** Next is a motion storyboard (key frames for the hero, the ripple and the evidence path).
-3. **Static build** of all six pages, matching Figma. **Done 13 Dec 2026, in `site/`.**
+3. **Static build** of all six pages, matching Figma. **Done 13 Dec 2026, in `docs/` (renamed from `site/` on 16 Dec 2026).**
 4. **Motion pass**, built from the spec in section 5. **Done, built alongside the static pages.** Still open: fonts are loaded from Google Fonts rather than self-hosted, and the forms aren't connected to an email provider yet.
 5. **QA:** Chrome, Safari, Firefox and Edge, on a real Android phone and iPhone, plus Lighthouse, an accessibility check and a reduced motion check.
 6. **Handoff:** a zipped site folder and a short readme, plus deployment once hosting is chosen.

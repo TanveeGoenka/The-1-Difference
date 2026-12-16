@@ -226,7 +226,11 @@
         target.focus();
         if (!reduce) { form.classList.remove('shake'); void form.offsetWidth; form.classList.add('shake'); }
       }
-      // TODO: connect to the email list provider once chosen. Until then the form goes to thanks.html.
+      if (problem) return;
+      // No email provider is connected yet. Go to the thank-you page without putting
+      // anything the person typed into the URL. Replace this with the provider's API call.
+      e.preventDefault();
+      window.location.href = form.getAttribute('action');
     });
   });
 

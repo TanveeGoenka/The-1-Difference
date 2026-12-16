@@ -579,3 +579,6 @@ p,li{text-wrap:pretty}
   .js [data-reveal]{opacity:1;transform:none;clip-path:none}
   .hero .w>span,.fade-up{transform:none;opacity:1}
 }
+
+.consent input:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
+.form-card .consent input:focus-visible{outline-color:var(--bteal)}
